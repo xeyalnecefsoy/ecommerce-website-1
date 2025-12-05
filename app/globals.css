@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --radius: 8px;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  @apply bg-white text-gray-900 antialiased dark:bg-gray-950 dark:text-gray-100;
+}
+
+.container-padding {
+  @apply px-4 sm:px-6 lg:px-8;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-md bg-brand px-4 py-2 text-white hover:bg-brand-600 transition-colors disabled:opacity-50 disabled:pointer-events-none;
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center rounded-md border border-brand text-brand px-4 py-2 hover:bg-brand/10 transition-colors dark:border-brand dark:text-brand;
+}
+
+.card {
+  @apply rounded-lg border border-gray-200 bg-white shadow-sm dark:bg-gray-900 dark:border-gray-800;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full bg-brand/10 text-brand px-2 py-0.5 text-xs font-medium;
+}
